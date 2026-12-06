@@ -1,10 +1,8 @@
 package backend;
 
 #if android
-import extension.androidtools.Permissions;
-import extension.androidtools.Settings;
-import extension.androidtools.os.Build;
-import extension.androidtools.os.Environment;
+import android.Permissions;
+import sys.FileSystem;
 #end
 
 class TapesStorage
@@ -21,7 +19,8 @@ class TapesStorage
 		#if android
 		try
 		{
-			return Environment.isExternalStorageManager();
+			FileSystem.readDirectory('/storage/emulated/0/Download');
+			return true;
 		}
 		catch (e:Dynamic)
 		{
@@ -53,10 +52,7 @@ class TapesStorage
 		#if android
 		try
 		{
-			if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R)
-				Settings.requestSetting('MANAGE_APP_ALL_FILES_ACCESS_PERMISSION');
-			else
-				Permissions.requestPermissions(['READ_EXTERNAL_STORAGE', 'WRITE_EXTERNAL_STORAGE']);
+			Permissions.requestPermissions([Permissions.READ_EXTERNAL_STORAGE, Permissions.WRITE_EXTERNAL_STORAGE]);
 		}
 		catch (e:Dynamic) {}
 		#end
