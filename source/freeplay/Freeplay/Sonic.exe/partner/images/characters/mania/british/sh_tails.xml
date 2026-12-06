@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sh_tails.png">
+	<!-- Created with Adobe Animate version 19.2.0.405 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="down0000" x="0" y="0" width="197" height="425"/>
+	<SubTexture name="down0001" x="0" y="0" width="197" height="425"/>
+	<SubTexture name="down0002" x="197" y="0" width="197" height="425"/>
+	<SubTexture name="down0003" x="197" y="0" width="197" height="425"/>
+	<SubTexture name="down0004" x="394" y="0" width="197" height="425"/>
+	<SubTexture name="down0005" x="394" y="0" width="197" height="425"/>
+	<SubTexture name="down0006" x="591" y="0" width="197" height="425"/>
+	<SubTexture name="down0007" x="591" y="0" width="197" height="425"/>
+	<SubTexture name="idle0000" x="788" y="0" width="196" height="425"/>
+	<SubTexture name="left0000" x="0" y="425" width="197" height="425"/>
+	<SubTexture name="left0001" x="0" y="425" width="197" height="425"/>
+	<SubTexture name="left0002" x="197" y="425" width="197" height="425"/>
+	<SubTexture name="left0003" x="197" y="425" width="197" height="425"/>
+	<SubTexture name="left0004" x="394" y="425" width="197" height="425"/>
+	<SubTexture name="left0005" x="394" y="425" width="197" height="425"/>
+	<SubTexture name="left0006" x="591" y="425" width="197" height="425"/>
+	<SubTexture name="left0007" x="591" y="425" width="197" height="425"/>
+	<SubTexture name="right0000" x="788" y="425" width="197" height="425"/>
+	<SubTexture name="right0001" x="788" y="425" width="197" height="425"/>
+	<SubTexture name="right0002" x="0" y="850" width="197" height="425"/>
+	<SubTexture name="right0003" x="0" y="850" width="197" height="425"/>
+	<SubTexture name="right0004" x="197" y="850" width="197" height="425"/>
+	<SubTexture name="right0005" x="197" y="850" width="197" height="425"/>
+	<SubTexture name="right0006" x="394" y="850" width="197" height="425"/>
+	<SubTexture name="right0007" x="394" y="850" width="197" height="425"/>
+	<SubTexture name="up0000" x="591" y="850" width="197" height="425"/>
+	<SubTexture name="up0001" x="591" y="850" width="197" height="425"/>
+	<SubTexture name="up0002" x="788" y="850" width="197" height="425"/>
+	<SubTexture name="up0003" x="788" y="850" width="197" height="425"/>
+	<SubTexture name="up0004" x="0" y="1275" width="197" height="425"/>
+	<SubTexture name="up0005" x="0" y="1275" width="197" height="425"/>
+	<SubTexture name="up0006" x="197" y="1275" width="197" height="425"/>
+	<SubTexture name="up0007" x="197" y="1275" width="197" height="425"/>
+</TextureAtlas>

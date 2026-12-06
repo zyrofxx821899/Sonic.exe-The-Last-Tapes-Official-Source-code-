@@ -1,0 +1,48 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				26,
+				87
+			],
+			"anim": "trans",
+			"fps": 24,
+			"name": "AAA CUCAAA",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				26,
+				87
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "AAA CUCAAA",
+			"indices": [
+				0,
+				1
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/AAA CUCAAA",
+	"position": [
+		26,
+		420
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		260,
+		-230
+	],
+	"sing_duration": 4,
+	"scale": 1.9
+}

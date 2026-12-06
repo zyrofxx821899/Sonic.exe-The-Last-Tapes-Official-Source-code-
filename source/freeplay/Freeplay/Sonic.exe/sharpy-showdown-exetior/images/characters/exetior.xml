@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="exetior.png">
+	<!-- Created with Adobe Animate version 22.0.7.214 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="exetior-down0000" x="0" y="0" width="843" height="1045" frameX="-1" frameY="0" frameWidth="845" frameHeight="1045"/>
+	<SubTexture name="exetior-down0001" x="0" y="0" width="843" height="1045" frameX="-1" frameY="0" frameWidth="845" frameHeight="1045"/>
+	<SubTexture name="exetior-down0002" x="843" y="0" width="845" height="1045"/>
+	<SubTexture name="exetior-down0003" x="843" y="0" width="845" height="1045"/>
+	<SubTexture name="exetior-down0004" x="1688" y="0" width="813" height="1040" frameX="-16" frameY="-5" frameWidth="845" frameHeight="1045"/>
+	<SubTexture name="exetior-down0005" x="1688" y="0" width="813" height="1040" frameX="-16" frameY="-5" frameWidth="845" frameHeight="1045"/>
+	<SubTexture name="exetior-down0006" x="2501" y="0" width="786" height="1034" frameX="-28" frameY="-10" frameWidth="845" frameHeight="1045"/>
+	<SubTexture name="exetior-down0007" x="2501" y="0" width="786" height="1034" frameX="-28" frameY="-10" frameWidth="845" frameHeight="1045"/>
+	<SubTexture name="exetior-down0008" x="2501" y="0" width="786" height="1034" frameX="-28" frameY="-10" frameWidth="845" frameHeight="1045"/>
+	<SubTexture name="exetior-idle0000" x="3287" y="0" width="796" height="1339" frameX="-31" frameY="0" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0001" x="3287" y="0" width="796" height="1339" frameX="-31" frameY="0" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0002" x="4083" y="0" width="781" height="1325" frameX="-39" frameY="-14" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0003" x="4083" y="0" width="781" height="1325" frameX="-39" frameY="-14" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0004" x="4864" y="0" width="770" height="1323" frameX="-46" frameY="-16" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0005" x="4864" y="0" width="770" height="1323" frameX="-46" frameY="-16" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0006" x="5634" y="0" width="755" height="1331" frameX="-33" frameY="-8" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0007" x="5634" y="0" width="755" height="1331" frameX="-33" frameY="-8" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0008" x="6389" y="0" width="764" height="1322" frameX="-18" frameY="-17" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0009" x="6389" y="0" width="764" height="1322" frameX="-18" frameY="-17" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0010" x="7153" y="0" width="774" height="1313" frameX="0" frameY="-26" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-idle0011" x="7153" y="0" width="774" height="1313" frameX="0" frameY="-26" frameWidth="827" frameHeight="1339"/>
+	<SubTexture name="exetior-left0000" x="0" y="1339" width="805" height="1338" frameX="-4" frameY="-1" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-left0001" x="0" y="1339" width="805" height="1338" frameX="-4" frameY="-1" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-left0002" x="805" y="1339" width="810" height="1339" frameX="0" frameY="0" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-left0003" x="805" y="1339" width="810" height="1339" frameX="0" frameY="0" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-left0004" x="1615" y="1339" width="769" height="1316" frameX="-52" frameY="-23" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-left0005" x="1615" y="1339" width="769" height="1316" frameX="-52" frameY="-23" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-left0006" x="2384" y="1339" width="764" height="1294" frameX="-102" frameY="-45" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-left0007" x="2384" y="1339" width="764" height="1294" frameX="-102" frameY="-45" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-left0008" x="2384" y="1339" width="764" height="1294" frameX="-102" frameY="-45" frameWidth="866" frameHeight="1339"/>
+	<SubTexture name="exetior-right0000" x="3148" y="1339" width="850" height="1195" frameX="-8" frameY="-2" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-right0001" x="3148" y="1339" width="850" height="1195" frameX="-8" frameY="-2" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-right0002" x="3998" y="1339" width="853" height="1198" frameX="-8" frameY="0" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-right0003" x="3998" y="1339" width="853" height="1198" frameX="-8" frameY="0" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-right0004" x="4851" y="1339" width="806" height="1174" frameX="-7" frameY="-23" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-right0005" x="4851" y="1339" width="806" height="1174" frameX="-7" frameY="-23" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-right0006" x="5657" y="1339" width="772" height="1152" frameX="0" frameY="-45" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-right0007" x="5657" y="1339" width="772" height="1152" frameX="0" frameY="-45" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-right0008" x="5657" y="1339" width="772" height="1152" frameX="0" frameY="-45" frameWidth="861" frameHeight="1198"/>
+	<SubTexture name="exetior-up0000" x="6429" y="1339" width="857" height="1404" frameX="-2" frameY="-2" frameWidth="860" frameHeight="1406"/>
+	<SubTexture name="exetior-up0001" x="6429" y="1339" width="857" height="1404" frameX="-2" frameY="-2" frameWidth="860" frameHeight="1406"/>
+	<SubTexture name="exetior-up0002" x="7286" y="1339" width="860" height="1406"/>
+	<SubTexture name="exetior-up0003" x="7286" y="1339" width="860" height="1406"/>
+	<SubTexture name="exetior-up0004" x="0" y="2745" width="836" height="1377" frameX="-16" frameY="-29" frameWidth="860" frameHeight="1406"/>
+	<SubTexture name="exetior-up0005" x="0" y="2745" width="836" height="1377" frameX="-16" frameY="-29" frameWidth="860" frameHeight="1406"/>
+	<SubTexture name="exetior-up0006" x="836" y="2745" width="811" height="1351" frameX="-31" frameY="-55" frameWidth="860" frameHeight="1406"/>
+	<SubTexture name="exetior-up0007" x="836" y="2745" width="811" height="1351" frameX="-31" frameY="-55" frameWidth="860" frameHeight="1406"/>
+	<SubTexture name="exetior-up0008" x="836" y="2745" width="811" height="1351" frameX="-31" frameY="-55" frameWidth="860" frameHeight="1406"/>
+</TextureAtlas>

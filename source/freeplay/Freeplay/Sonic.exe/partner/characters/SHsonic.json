@@ -1,0 +1,122 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-8,
+				95
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "sonicup"
+		},
+		{
+			"offsets": [
+				43,
+				-101
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "sonicdown"
+		},
+		{
+			"offsets": [
+				51,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "sonicright"
+		},
+		{
+			"offsets": [
+				401,
+				-47
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "sonicleft"
+		},
+		{
+			"offsets": [
+				4,
+				141
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "sonicmissup"
+		},
+		{
+			"offsets": [
+				82,
+				-116
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "sonicmissdown"
+		},
+		{
+			"offsets": [
+				5,
+				-32
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "sonicmissright"
+		},
+		{
+			"offsets": [
+				473,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "sonicmissleft"
+		},
+		{
+			"offsets": [
+				-5,
+				20
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "sonicidle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/mania/shsonic",
+	"position": [
+		200,
+		0
+	],
+	"healthicon": "maniaSonic",
+	"flip_x": true,
+	"healthbar_colors": [
+		63,
+		118,
+		176
+	],
+	"camera_position": [
+		150,
+		90
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,20 @@
+{
+	"songs": [
+		["s", "sornic", [0, 0, 255]]
+	],
+		"difficulties": "hard",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"weekBackground": "sornic",
+
+	"storyName": "sornic",
+	"weekBefore": "sornic",
+	"weekName": "sornic",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

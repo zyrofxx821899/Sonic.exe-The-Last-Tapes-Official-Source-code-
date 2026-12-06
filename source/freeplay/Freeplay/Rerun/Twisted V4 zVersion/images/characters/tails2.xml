@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tails2.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="crazytails down0000" x="0" y="781" width="468" height="330" frameX="-162" frameY="-163" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails down0001" x="407" y="1427" width="414" height="289" frameX="-166" frameY="-194" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails idle0000" x="416" y="1111" width="415" height="310" frameX="-164" frameY="-153" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails idle0001" x="0" y="1111" width="416" height="316" frameX="-166" frameY="-147" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails idle0002" x="904" y="781" width="426" height="309" frameX="-168" frameY="-154" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails idle0003" x="468" y="781" width="436" height="312" frameX="-163" frameY="-151" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails idle0004" x="831" y="1111" width="415" height="290" frameX="-163" frameY="-173" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails idle0005" x="0" y="1427" width="407" height="294" frameX="-164" frameY="-169" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails idle0006" x="1467" y="315" width="366" height="299" frameX="-166" frameY="-164" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails idle0007" x="1467" y="614" width="363" height="301" frameX="-169" frameY="-162" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails left0000" x="941" y="316" width="472" height="330" frameX="-266" frameY="-164" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails left0001" x="1467" y="0" width="405" height="315" frameX="-264" frameY="-165" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails right0000" x="0" y="461" width="595" height="320" frameX="-75" frameY="-166" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails right0001" x="941" y="0" width="526" height="316" frameX="-85" frameY="-171" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails up0000" x="481" y="0" width="460" height="441" frameX="-268" frameY="-32" frameWidth="751" frameHeight="498"/>
+	<SubTexture name="crazytails up0001" x="0" y="0" width="481" height="461" frameX="-270" frameY="-10" frameWidth="751" frameHeight="498"/>
+</TextureAtlas>

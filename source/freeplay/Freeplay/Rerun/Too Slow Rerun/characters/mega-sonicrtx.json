@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				248,
+				-14
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "MEGA SONIC LEFT"
+		},
+		{
+			"offsets": [
+				-8,
+				-83
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "MEGA SONIC DOWN"
+		},
+		{
+			"offsets": [
+				79,
+				129
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "MEGA SONIC UP"
+		},
+		{
+			"offsets": [
+				-80,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "MEGA SONIC RIGHT"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "MEGA SONIC IDLE",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/rtx/MEGA_SONIC",
+	"position": [
+		-130,
+		-210
+	],
+	"healthicon": "sonic",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		51,
+		255
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 3.2,
+	"scale": 1
+}

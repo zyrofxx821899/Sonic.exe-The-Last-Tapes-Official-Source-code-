@@ -1,0 +1,111 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				27,
+				64
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Fleetway Grrr",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				27,
+				64
+			],
+			"anim": "grr",
+			"fps": 24,
+			"name": "Fleetway Grrr",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				30,
+				-30
+			],
+			"anim": "laugh",
+			"fps": 24,
+			"name": "Fleetway Laugh",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				4,
+				-34
+			],
+			"anim": "shut-up",
+			"fps": 24,
+			"name": "Fleetway Shut Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "stepitup",
+			"fps": 24,
+			"name": "Fleetway StepItUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-80
+			],
+			"anim": "too-slow",
+			"fps": 24,
+			"name": "Fleetway Too Slow",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-50,
+				-20
+			],
+			"anim": "yourefinished",
+			"fps": 24,
+			"name": "Fleetway YoureFinished",
+			"indices": []
+		},
+		{
+			"offsets": [
+				10,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "what",
+			"indices": [],
+			"name": "Fleetway WHAT_questionn"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/fleetway1",
+	"position": [
+		62,
+		-577
+	],
+	"healthicon": "fleetway",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		202,
+		0
+	],
+	"camera_position": [
+		-180,
+		-210
+	],
+	"sing_duration": 6.1,
+	"scale": 2.5
+}

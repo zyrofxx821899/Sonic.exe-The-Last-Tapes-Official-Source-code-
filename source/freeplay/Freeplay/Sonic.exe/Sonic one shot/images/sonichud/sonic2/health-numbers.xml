@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="health-numbers.png">
+<SubTexture name="nums 00000" x="0" y="0" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 10000" x="7" y="0" width="4" height="7" frameX="-2" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 20000" x="11" y="0" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 30000" x="0" y="7" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 40000" x="7" y="7" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 50000" x="18" y="0" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 60000" x="18" y="7" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 70000" x="0" y="14" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 80000" x="7" y="14" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+<SubTexture name="nums 90000" x="14" y="14" width="7" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="7" />
+</TextureAtlas>

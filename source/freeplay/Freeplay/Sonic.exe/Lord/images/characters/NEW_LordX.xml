@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NEW_LordX.png">
+	<!-- Created with Adobe Animate version 23.0.1.70 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="LORD_DOWN0000" x="0" y="0" width="629" height="655" frameX="0" frameY="-11" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0001" x="0" y="0" width="629" height="655" frameX="0" frameY="-11" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0002" x="629" y="0" width="618" height="660" frameX="-1" frameY="-6" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0003" x="629" y="0" width="618" height="660" frameX="-1" frameY="-6" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0004" x="1247" y="0" width="618" height="666" frameX="-1" frameY="0" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0005" x="1247" y="0" width="618" height="666" frameX="-1" frameY="0" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0006" x="1865" y="0" width="618" height="665" frameX="-1" frameY="-1" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0007" x="1865" y="0" width="618" height="665" frameX="-1" frameY="-1" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0008" x="1865" y="0" width="618" height="665" frameX="-1" frameY="-1" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_DOWN0009" x="1865" y="0" width="618" height="665" frameX="-1" frameY="-1" frameWidth="629" frameHeight="666"/>
+	<SubTexture name="LORD_IDLE0000" x="2483" y="0" width="617" height="709" frameX="-13" frameY="-10" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0001" x="2483" y="0" width="617" height="709" frameX="-13" frameY="-10" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0002" x="3100" y="0" width="609" height="713" frameX="-11" frameY="-6" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0003" x="3100" y="0" width="609" height="713" frameX="-11" frameY="-6" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0004" x="0" y="713" width="618" height="719" frameX="-1" frameY="0" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0005" x="0" y="713" width="618" height="719" frameX="-1" frameY="0" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0006" x="618" y="713" width="619" height="717" frameX="0" frameY="-2" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0007" x="618" y="713" width="619" height="717" frameX="0" frameY="-2" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0008" x="618" y="713" width="619" height="717" frameX="0" frameY="-2" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_IDLE0009" x="618" y="713" width="619" height="717" frameX="0" frameY="-2" frameWidth="630" frameHeight="719"/>
+	<SubTexture name="LORD_LEFT0000" x="1237" y="713" width="906" height="684" frameX="0" frameY="0" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0001" x="1237" y="713" width="906" height="684" frameX="0" frameY="0" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0002" x="2143" y="713" width="897" height="684" frameX="-10" frameY="0" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0003" x="2143" y="713" width="897" height="684" frameX="-10" frameY="0" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0004" x="3040" y="713" width="892" height="682" frameX="-15" frameY="-2" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0005" x="3040" y="713" width="892" height="682" frameX="-15" frameY="-2" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0006" x="0" y="1432" width="892" height="682" frameX="-15" frameY="-2" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0007" x="0" y="1432" width="892" height="682" frameX="-15" frameY="-2" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0008" x="0" y="1432" width="892" height="682" frameX="-15" frameY="-2" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_LEFT0009" x="0" y="1432" width="892" height="682" frameX="-15" frameY="-2" frameWidth="907" frameHeight="684"/>
+	<SubTexture name="LORD_RIGHT0000" x="892" y="1432" width="605" height="691" frameX="-19" frameY="-1" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0001" x="892" y="1432" width="605" height="691" frameX="-19" frameY="-1" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0002" x="1497" y="1432" width="612" height="691" frameX="-10" frameY="-1" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0003" x="1497" y="1432" width="612" height="691" frameX="-10" frameY="-1" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0004" x="2109" y="1432" width="622" height="692" frameX="0" frameY="0" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0005" x="2109" y="1432" width="622" height="692" frameX="0" frameY="0" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0006" x="2731" y="1432" width="621" height="692" frameX="-1" frameY="0" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0007" x="2731" y="1432" width="621" height="692" frameX="-1" frameY="0" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0008" x="2731" y="1432" width="621" height="692" frameX="-1" frameY="0" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_RIGHT0009" x="2731" y="1432" width="621" height="692" frameX="-1" frameY="0" frameWidth="624" frameHeight="692"/>
+	<SubTexture name="LORD_UP0000" x="0" y="2124" width="774" height="1087" frameX="-11" frameY="0" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0001" x="0" y="2124" width="774" height="1087" frameX="-11" frameY="0" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0002" x="774" y="2124" width="785" height="1059" frameX="-7" frameY="-28" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0003" x="774" y="2124" width="785" height="1059" frameX="-7" frameY="-28" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0004" x="1559" y="2124" width="797" height="1034" frameX="-4" frameY="-53" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0005" x="1559" y="2124" width="797" height="1034" frameX="-4" frameY="-53" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0006" x="2356" y="2124" width="810" height="1027" frameX="0" frameY="-60" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0007" x="2356" y="2124" width="810" height="1027" frameX="0" frameY="-60" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0008" x="2356" y="2124" width="810" height="1027" frameX="0" frameY="-60" frameWidth="810" frameHeight="1087"/>
+	<SubTexture name="LORD_UP0009" x="2356" y="2124" width="810" height="1027" frameX="0" frameY="-60" frameWidth="810" frameHeight="1087"/>
+</TextureAtlas>

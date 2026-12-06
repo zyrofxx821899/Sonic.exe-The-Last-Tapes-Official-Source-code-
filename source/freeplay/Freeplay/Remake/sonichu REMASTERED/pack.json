@@ -1,0 +1,6 @@
+{
+	"name": sanic 2.5",
+	"description": "Description",
+	"restart":false,
+	"color": [170, 0, 255]
+}

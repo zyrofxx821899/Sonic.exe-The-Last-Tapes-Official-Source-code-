@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="movi.png">
+<SubTexture name="movi run0000" x="2304" y="0" width="2304" height="1416" frameX="0" frameY="0" frameWidth="2304" frameHeight="1416" />
+<SubTexture name="movi run0001" x="0" y="1416" width="2304" height="1416" frameX="0" frameY="0" frameWidth="2304" frameHeight="1416" />
+<SubTexture name="movi run0002" x="2304" y="1416" width="2304" height="1416" frameX="0" frameY="0" frameWidth="2304" frameHeight="1416" />
+<SubTexture name="movi run0003" x="0" y="2832" width="2304" height="1416" frameX="0" frameY="0" frameWidth="2304" frameHeight="1416" />
+<SubTexture name="movi run0004" x="2304" y="2832" width="2304" height="1416" frameX="0" frameY="0" frameWidth="2304" frameHeight="1416" />
+<SubTexture name="movi run0005" x="0" y="0" width="2304" height="1416" frameX="0" frameY="0" frameWidth="2304" frameHeight="1416" />
+<SubTexture name="movi run0006" x="4608" y="0" width="2304" height="1416" frameX="0" frameY="0" frameWidth="2304" frameHeight="1416" />
+<SubTexture name="movi run0007" x="4608" y="1416" width="2304" height="1416" frameX="0" frameY="0" frameWidth="2304" frameHeight="1416" />
+</TextureAtlas>

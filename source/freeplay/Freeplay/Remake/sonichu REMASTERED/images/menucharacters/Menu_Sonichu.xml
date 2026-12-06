@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Menu_Sonichu.png">
+	<!-- Created with Adobe Animate version 22.0.7.214 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="sonichu idle0000" x="0" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0001" x="0" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0002" x="391" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0003" x="391" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0004" x="782" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0005" x="782" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0006" x="1173" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0007" x="1173" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0008" x="1564" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0009" x="1564" y="0" width="391" height="547"/>
+	<SubTexture name="sonichu idle0010" x="0" y="547" width="391" height="547"/>
+	<SubTexture name="sonichu idle0011" x="0" y="547" width="391" height="547"/>
+	<SubTexture name="sonichu idle0012" x="391" y="547" width="391" height="547"/>
+	<SubTexture name="sonichu idle0013" x="391" y="547" width="391" height="547"/>
+	<SubTexture name="sonichu idle0014" x="391" y="547" width="391" height="547"/>
+	<SubTexture name="sonichu idle0015" x="391" y="547" width="391" height="547"/>
+</TextureAtlas>

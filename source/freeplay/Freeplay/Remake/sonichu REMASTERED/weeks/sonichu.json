@@ -1,0 +1,41 @@
+{
+	"songs": [
+		[
+			"Shocker",
+			"chu",
+			[
+				255,
+				255,
+				80
+			]
+		],
+		[
+			"extreme zap",
+			"chu",
+			[
+				255,
+				255,
+				80
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "bg",
+	"difficulties": "hard",
+	"weekCharacters": [
+		"sonichu",
+		"bf_chu",
+		""
+	],
+	"storyName": "oh no...chris chan",
+	"weekName": "Custom Week",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": false,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}
