@@ -1,0 +1,11 @@
+sky
+treesmidback
+treesleft
+treesmid
+treesoutermid
+treesinnermid
+treesright
+outerbush
+grass
+fg
+overlay (overlay blend)

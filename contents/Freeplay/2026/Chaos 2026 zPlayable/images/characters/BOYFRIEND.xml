@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="BOYFRIEND.png">
+	<SubTexture name="BF HEY!!0000" x="1321" y="0" width="256" height="270" frameX="0" frameY="0" frameWidth="269" frameHeight="271"/>
+	<SubTexture name="BF HEY!!0001" x="542" y="268" width="269" height="266" frameX="0" frameY="-5" frameWidth="269" frameHeight="271"/>
+	<SubTexture name="BF HEY!!0002" x="542" y="0" width="269" height="268" frameX="0" frameY="-3" frameWidth="269" frameHeight="271"/>
+	<SubTexture name="BF idle dance0000" x="548" y="545" width="263" height="255" frameX="0" frameY="-12" frameWidth="266" frameHeight="267"/>
+	<SubTexture name="BF idle dance0001" x="798" y="807" width="265" height="255" frameX="0" frameY="-12" frameWidth="266" frameHeight="267"/>
+	<SubTexture name="BF idle dance0002" x="534" y="807" width="264" height="259" frameX="-1" frameY="-8" frameWidth="266" frameHeight="267"/>
+	<SubTexture name="BF idle dance0003" x="811" y="0" width="266" height="267" frameX="0" frameY="0" frameWidth="266" frameHeight="267"/>
+	<SubTexture name="BF idle dance0004" x="811" y="267" width="265" height="267" frameX="-1" frameY="0" frameWidth="266" frameHeight="267"/>
+	<SubTexture name="BF NOTE DOWN0000" x="1077" y="837" width="243" height="232" frameX="0" frameY="-3" frameWidth="243" frameHeight="235"/>
+	<SubTexture name="BF NOTE DOWN0001" x="0" y="1333" width="242" height="235" frameX="0" frameY="0" frameWidth="243" frameHeight="235"/>
+	<SubTexture name="BF NOTE LEFT0000" x="1321" y="270" width="248" height="263" frameX="0" frameY="0" frameWidth="249" frameHeight="263"/>
+	<SubTexture name="BF NOTE LEFT0001" x="244" y="1071" width="242" height="262" frameX="-7" frameY="-1" frameWidth="249" frameHeight="263"/>
+	<SubTexture name="BF NOTE RIGHT0000" x="269" y="807" width="265" height="263" frameX="0" frameY="-1" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="BF NOTE RIGHT0001" x="811" y="534" width="265" height="264" frameX="0" frameY="0" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="BF NOTE UP0000" x="1077" y="286" width="240" height="289" frameX="-3" frameY="0" frameWidth="244" frameHeight="289"/>
+	<SubTexture name="BF NOTE UP0001" x="1077" y="0" width="244" height="286" frameX="0" frameY="-3" frameWidth="244" frameHeight="289"/>
+	<SubTexture name="boyfriend dodge0000" x="0" y="1071" width="244" height="262" frameX="-1" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0001" x="1077" y="575" width="244" height="262" frameX="-1" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0002" x="282" y="279" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0003" x="1321" y="795" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0004" x="1321" y="533" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0005" x="282" y="279" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0006" x="1321" y="795" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0007" x="1321" y="533" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0008" x="282" y="279" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0009" x="1321" y="795" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0010" x="1321" y="533" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0011" x="282" y="279" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0012" x="1321" y="795" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0013" x="1321" y="533" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="boyfriend dodge0014" x="282" y="279" width="246" height="262" frameX="0" frameY="0" frameWidth="246" frameHeight="262"/>
+	<SubTexture name="dalt0000" x="741" y="1071" width="254" height="234" frameX="-1" frameY="-5" frameWidth="255" frameHeight="239"/>
+	<SubTexture name="dalt0001" x="486" y="1071" width="255" height="239" frameX="0" frameY="0" frameWidth="255" frameHeight="239"/>
+	<SubTexture name="lalt0000" x="0" y="545" width="274" height="262" frameX="0" frameY="0" frameWidth="287" frameHeight="262"/>
+	<SubTexture name="lalt0001" x="0" y="0" width="282" height="262" frameX="-5" frameY="0" frameWidth="287" frameHeight="262"/>
+	<SubTexture name="ralt0000" x="274" y="545" width="274" height="262" frameX="0" frameY="-2" frameWidth="274" frameHeight="264"/>
+	<SubTexture name="ralt0001" x="0" y="807" width="269" height="264" frameX="0" frameY="0" frameWidth="274" frameHeight="264"/>
+	<SubTexture name="ualt0000" x="0" y="262" width="260" height="283" frameX="0" frameY="0" frameWidth="260" frameHeight="283"/>
+	<SubTexture name="ualt0001" x="282" y="0" width="260" height="279" frameX="0" frameY="-4" frameWidth="260" frameHeight="283"/>
+</TextureAtlas>

@@ -1,0 +1,56 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-37,
+				-30
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-36,
+				15
+			],
+			"anim": "POP",
+			"fps": 24,
+			"name": "PopUP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-39,
+				15
+			],
+			"anim": "WelcomeB",
+			"fps": 24,
+			"name": "Welcome",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/LORD_INTRO",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "None",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		-90,
+		110
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

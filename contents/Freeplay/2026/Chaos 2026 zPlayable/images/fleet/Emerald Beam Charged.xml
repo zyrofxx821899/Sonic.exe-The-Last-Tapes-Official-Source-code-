@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Emerald Beam Charged.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Emerald Beam Charged instance 0000" x="373" y="0" width="174" height="250" frameX="-21" frameY="-19" frameWidth="218" frameHeight="291"/>
+	<SubTexture name="Emerald Beam Charged instance 0001" x="191" y="0" width="182" height="255" frameX="-17" frameY="-16" frameWidth="218" frameHeight="291"/>
+	<SubTexture name="Emerald Beam Charged instance 0002" x="0" y="0" width="191" height="261" frameX="-12" frameY="-12" frameWidth="218" frameHeight="291"/>
+</TextureAtlas>

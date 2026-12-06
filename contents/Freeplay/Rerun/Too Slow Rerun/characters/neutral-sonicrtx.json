@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "NEUTRAL SONIC IDLE",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				27,
+				-6
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "NEUTRAL SONIC LEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				16,
+				-6
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "NEUTRAL SONIC DOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-3,
+				5
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "NEUTRAL SONIC UP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				10
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "NEUTRAL SONIC RIGHT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				11,
+				4
+			],
+			"anim": "transformation",
+			"fps": 24,
+			"name": "SONIC TRANSFORMATION",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/rtx/NEUTRAL_SONIC",
+	"position": [
+		-70,
+		-20
+	],
+	"healthicon": "neutral-sonic",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		51,
+		255
+	],
+	"camera_position": [
+		-55,
+		100
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

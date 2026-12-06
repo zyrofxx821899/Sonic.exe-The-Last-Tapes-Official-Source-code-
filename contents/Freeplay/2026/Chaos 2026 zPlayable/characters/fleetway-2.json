@@ -1,0 +1,67 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-23,
+				-90
+			],
+			"anim": "scream",
+			"fps": 24,
+			"name": "Fleetway Scream",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				-40
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "Fleetway Right Alt",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				90
+			],
+			"anim": "show-you",
+			"fps": 24,
+			"name": "Fleetway Show You",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-80
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Fleetway Scream",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/fleetway2",
+	"position": [
+		80,
+		-540
+	],
+	"healthicon": "fleetway",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		202,
+		0
+	],
+	"camera_position": [
+		-200,
+		-250
+	],
+	"sing_duration": 6.1,
+	"scale": 2.5
+}

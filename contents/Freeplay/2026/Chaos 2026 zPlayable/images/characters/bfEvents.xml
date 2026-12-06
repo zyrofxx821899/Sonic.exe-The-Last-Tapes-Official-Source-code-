@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bfEvents.png">
+	<SubTexture name="dab0000" x="0" y="1423" width="261" height="235" frameX="0" frameY="-9" frameWidth="266" frameHeight="244"/>
+	<SubTexture name="dab0001" x="1036" y="1155" width="263" height="244" frameX="-3" frameY="0" frameWidth="266" frameHeight="244"/>
+	<SubTexture name="dedo0000" x="0" y="0" width="361" height="352" frameX="0" frameY="0" frameWidth="361" frameHeight="352"/>
+	<SubTexture name="dedo0001" x="361" y="0" width="347" height="345" frameX="-10" frameY="-7" frameWidth="361" frameHeight="352"/>
+	<SubTexture name="pistola0000" x="0" y="352" width="332" height="268" frameX="-24" frameY="0" frameWidth="356" frameHeight="268"/>
+	<SubTexture name="omaiga0000" x="1539" y="0" width="238" height="267" frameX="0" frameY="0" frameWidth="238" frameHeight="267"/>
+	<SubTexture name="iralo0000" x="809" y="889" width="267" height="257" frameX="-29" frameY="-12" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="iralo0001" x="542" y="889" width="267" height="258" frameX="-28" frameY="-11" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="iralo0002" x="0" y="620" width="288" height="269" frameX="-2" frameY="0" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="iralo0003" x="708" y="0" width="290" height="268" frameX="-2" frameY="-1" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="iralo0004" x="288" y="620" width="289" height="268" frameX="-3" frameY="-1" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="iralo0005" x="708" y="268" width="290" height="268" frameX="-2" frameY="-1" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="iralo0006" x="332" y="352" width="292" height="268" frameX="0" frameY="-1" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="iralo0007" x="288" y="620" width="289" height="268" frameX="-3" frameY="-1" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="iralo0008" x="708" y="268" width="290" height="268" frameX="-2" frameY="-1" frameWidth="296" frameHeight="269"/>
+	<SubTexture name="ake miedo0000" x="783" y="1155" width="253" height="261" frameX="0" frameY="-6" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0001" x="1270" y="0" width="269" height="267" frameX="-38" frameY="0" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0002" x="271" y="889" width="271" height="266" frameX="-34" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0003" x="998" y="0" width="272" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0004" x="998" y="0" width="272" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0005" x="998" y="0" width="272" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0006" x="998" y="0" width="272" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0007" x="998" y="0" width="272" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0008" x="998" y="0" width="272" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0009" x="998" y="532" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0010" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0011" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0012" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0013" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0014" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0015" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0016" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0017" x="577" y="620" width="272" height="266" frameX="-31" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0018" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0019" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0020" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0021" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0022" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0023" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0024" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0025" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0026" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0027" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0028" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0029" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0030" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0031" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0032" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0033" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0034" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="wats0000" x="522" y="1155" width="261" height="268" frameX="0" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0001" x="0" y="1155" width="261" height="268" frameX="0" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0002" x="522" y="1155" width="261" height="268" frameX="0" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0003" x="0" y="1155" width="261" height="268" frameX="0" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0004" x="522" y="1155" width="261" height="268" frameX="0" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0005" x="0" y="1155" width="261" height="268" frameX="0" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0006" x="522" y="1155" width="261" height="268" frameX="0" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0007" x="0" y="1155" width="261" height="268" frameX="0" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0008" x="261" y="1155" width="261" height="268" frameX="-1" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0009" x="1270" y="535" width="268" height="266" frameX="-8" frameY="-2" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0010" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0011" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0012" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0013" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0014" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0015" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0016" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0017" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0018" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0019" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0020" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0021" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0022" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0023" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0024" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0025" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0026" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0027" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0028" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0029" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0030" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0031" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0032" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0033" x="1270" y="801" width="266" height="268" frameX="-8" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="wats0034" x="1270" y="267" width="266" height="268" frameX="-7" frameY="0" frameWidth="276" frameHeight="268"/>
+	<SubTexture name="ake miedo0035" x="998" y="532" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0036" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0037" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0038" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0039" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0040" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0041" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0042" x="998" y="266" width="271" height="266" frameX="-36" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0043" x="577" y="620" width="272" height="266" frameX="-31" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0044" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0045" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0046" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0047" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0048" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0049" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0050" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0051" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0052" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0053" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0054" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0055" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0056" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0057" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0058" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0059" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+	<SubTexture name="ake miedo0060" x="0" y="889" width="271" height="266" frameX="-33" frameY="-1" frameWidth="307" frameHeight="267"/>
+</TextureAtlas>

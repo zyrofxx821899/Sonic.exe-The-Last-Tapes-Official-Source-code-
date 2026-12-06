@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sonic-numbers.png">
+<SubTexture name="nums 00000" x="0" y="0" width="8" height="11" frameX="0" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 10000" x="8" y="0" width="4" height="11" frameX="-2" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 20000" x="12" y="0" width="8" height="11" frameX="0" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 30000" x="20" y="0" width="8" height="11" frameX="0" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 40000" x="0" y="11" width="7" height="11" frameX="-1" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 50000" x="7" y="11" width="8" height="11" frameX="0" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 60000" x="15" y="11" width="8" height="11" frameX="0" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 70000" x="28" y="0" width="7" height="11" frameX="-1" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 80000" x="0" y="22" width="8" height="11" frameX="0" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums 90000" x="8" y="22" width="8" height="11" frameX="0" frameY="0" frameWidth="8" frameHeight="11" />
+<SubTexture name="nums -0000" x="28" y="11" width="7" height="3" frameX="-1" frameY="-4" frameWidth="8" frameHeight="11" />
+</TextureAtlas>

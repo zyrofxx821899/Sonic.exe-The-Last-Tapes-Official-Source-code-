@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="AAA CUCAAA.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="AAA CUCAAA0000" x="0" y="1088" width="205" height="207" frameX="-97" frameY="-111" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0001" x="0" y="1088" width="205" height="207" frameX="-97" frameY="-111" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0002" x="205" y="1088" width="205" height="207" frameX="-97" frameY="-111" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0003" x="205" y="1088" width="205" height="207" frameX="-97" frameY="-111" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0004" x="0" y="1295" width="203" height="209" frameX="-97" frameY="-109" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0005" x="0" y="1295" width="203" height="209" frameX="-97" frameY="-109" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0006" x="616" y="1088" width="204" height="199" frameX="-98" frameY="-119" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0007" x="616" y="1088" width="204" height="199" frameX="-98" frameY="-119" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0008" x="820" y="1088" width="205" height="198" frameX="-96" frameY="-120" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0009" x="820" y="1088" width="205" height="198" frameX="-96" frameY="-120" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0010" x="410" y="1088" width="206" height="199" frameX="-96" frameY="-119" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0011" x="410" y="1088" width="206" height="199" frameX="-96" frameY="-119" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0012" x="410" y="1088" width="206" height="199" frameX="-96" frameY="-119" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0013" x="410" y="1088" width="206" height="199" frameX="-96" frameY="-119" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0014" x="0" y="0" width="372" height="378" frameX="-25" frameY="-17" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0015" x="0" y="0" width="372" height="378" frameX="-25" frameY="-17" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0016" x="0" y="738" width="346" height="350" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0017" x="346" y="378" width="352" height="348" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0018" x="1430" y="0" width="346" height="348" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0019" x="346" y="738" width="346" height="350" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0020" x="1078" y="347" width="352" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0021" x="0" y="378" width="346" height="360" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0022" x="372" y="0" width="346" height="362" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0023" x="1078" y="0" width="352" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0024" x="1430" y="695" width="346" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0025" x="1038" y="738" width="346" height="349" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0026" x="698" y="378" width="352" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0027" x="1430" y="348" width="346" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0028" x="692" y="738" width="346" height="349" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0029" x="718" y="0" width="360" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0030" x="1430" y="0" width="346" height="348" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0031" x="346" y="738" width="346" height="350" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0032" x="1078" y="347" width="352" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0033" x="0" y="378" width="346" height="360" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0034" x="372" y="0" width="346" height="362" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0035" x="1078" y="0" width="352" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0036" x="1430" y="695" width="346" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0037" x="1038" y="738" width="346" height="349" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0038" x="698" y="378" width="352" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0039" x="1430" y="348" width="346" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0040" x="692" y="738" width="346" height="349" frameX="-13" frameY="-10" frameWidth="397" frameHeight="395"/>
+	<SubTexture name="AAA CUCAAA0041" x="718" y="0" width="360" height="347" frameX="-13" frameY="-12" frameWidth="397" frameHeight="395"/>
+</TextureAtlas>

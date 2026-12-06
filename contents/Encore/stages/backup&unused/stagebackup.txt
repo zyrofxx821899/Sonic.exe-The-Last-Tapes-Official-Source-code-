@@ -1,0 +1,250 @@
+function onCreate()
+
+    ----------
+    makeLuaSprite('glitch', 'glitch', -300, -60);
+	setLuaSpriteScrollFactor('glitch', 0.1, 0.1);
+
+	makeLuaSprite('trees', 'trees', -300, -180);
+	setLuaSpriteScrollFactor('trees', 0.8, 0.8);
+
+    --------
+
+    makeAnimatedLuaSprite('static', 'exep3/Phase3Static', 0, 0)
+    addAnimationByPrefix('static', 'flash', 'Phase3Static instance 1', 24, false)
+    setGraphicSize('static', getProperty('static.width') * 4)
+    setProperty('static.alpha', 0.3)
+    setProperty('static.visible', false)
+    addLuaSprite('static', true)
+    setObjectCamera('static', 'other')
+
+    makeLuaSprite('bg', 'exep3/Glitch', -621, -365)
+    addLuaSprite('bg', false)
+    setGraphicSize('bg', getProperty('bg.width') * 1.2)
+
+    makeAnimatedLuaSprite('daSTAT', 'daSTAT', 0, 0)
+    addAnimationByPrefix('daSTAT', 'STAT', 'staticFLASH', 24, true)
+    scaleObject('daSTAT', 4, 4)
+    setObjectCamera('daSTAT', 'other')
+    setProperty('daSTAT.alpha', 0.3)
+    setProperty('daSTAT.visible', false)
+    addLuaSprite('daSTAT', true)
+
+    makeAnimatedLuaSprite('plasticShit', 'exep3/NewTitleMenuBG', -500, -400)
+    addAnimationByPrefix('plasticShit', 'ImGonnaDie', 'TitleMenuSSBG instance 1', 24, true)
+    setProperty('plasticShit.visible', false)
+    addLuaSprite('plasticShit', false)
+    scaleObject('plasticShit', 6.5, 5)
+
+    makeLuaSprite('trees1', 'exep3/Trees', -607, -401)
+    addLuaSprite('trees1')
+    setScrollFactor('trees1', 0.95, 1)
+    setGraphicSize('trees1', getProperty('trees1.width') * 1.2)
+
+    makeLuaSprite('trees2', 'exep3/Trees2', -623, -410)
+    setGraphicSize('trees2', getProperty('trees2.width') * 1.2)
+    addLuaSprite('trees2', false)
+
+    makeLuaSprite('grass', 'exep3/Grass', -630, -266)
+    addLuaSprite('grass', false)
+    setGraphicSize('grass', getProperty('grass.width') * 1.2)
+
+    ---------
+
+    makeLuaSprite('hill', 'exep3/Hill1', -621, -365)
+    addLuaSprite('hill', false)
+    setGraphicSize('hill', getProperty('bg.width') * 1.2)
+end
+
+
+function onSongStart()
+	setProperty('static.visible', true)
+end
+
+function onStepHit()
+
+
+    if curStep == 1088 then
+        setProperty('plasticShit.visible', true)
+        removeLuaSprite('hill', true)
+    end
+
+    if curStep == 1344 then
+        setProperty('plasticShit.visible', false)
+        addLuaSprite('glitch', false)
+        addLuaSprite('trees', false)
+    end
+
+    if curStep == 2368 then
+        setProperty('plasticShit.visible', true)
+        removeLuaSprite('glitch', false)
+        removeLuaSprite('trees', false)
+    end
+
+    if curStep == 2880 then
+        setProperty('plasticShit.visible', false)
+    end
+
+    if curStep == 4664 then
+        setProperty('plasticShit.visible', true)
+    end
+end
+
+function onUpdate(elapsed)
+
+    if getProperty('static.animation.curAnim.finished') and getProperty('static.animation.curAnim.name') == 'flash' then
+        setProperty('static.alpha', 0)
+    else
+        setProperty('static.alpha', 0.7)
+    end
+end
+
+-----------------
+--function onCreate()
+	
+	
+	
+
+--	makeLuaSprite('YCR_sky', 'Stages/SonicP2/sky', -1000, -500);
+--	makeLuaSprite('YCR_Grass', 'Stages/SonicP2/Grass', -550, -150)
+--	makeLuaSprite('YCR_trees', 'Stages/SonicP2/trees', -550, -150)
+--	makeLuaSprite('YCR_TreesFront', 'Stages/SonicP2/TreesFront', -550, -150)
+--	makeLuaSprite('YCR_GrassBack', 'Stages/SonicP2/GrassBack', -550, -250)
+--	makeLuaSprite('YCR_TopOverlay', 'Stages/SonicP2/TopOverlay', -550, -150)
+--	scaleObject('YCR_sky', 2.0, 2.0);
+--	setScrollFactor('YCR_sky', 0.9, 0.9);
+--	-setScrollFactor('YCR_backtrees', 1.05, 1.0);
+--	setScrollFactor('YCR_trees', 1.025, 1.0);
+--	setProperty('YCR_sky.antialiasing', true);
+--	setProperty('p3_Stats.antialiasing', true);
+--	setProperty('YCR_backtrees.antialiasing', true);
+--	setProperty('YCR_floor.antialiasing', true);
+--	setProperty('YCR_trees.antialiasing', true);
+--
+--	makeAnimatedLuaSprite('bg1', 'Stages/SonicP2/bg1', -1000, -730)
+--	setLuaSpriteScrollFactor('bg1', 0.9, 0.9);
+--	scaleObject('bg1', 8, 8)
+--
+--	makeAnimatedLuaSprite('bg2', 'Stages/SonicP2/bg2', -1000, -730)
+--	setLuaSpriteScrollFactor('bg2', 0.7, 0.7);
+--	scaleObject('bg2', 8, 8)
+--
+--	makeLuaSprite('bg3', 'Stages/SonicP2/bg3', -1000, -730)
+----	setLuaSpriteScrollFactor('bg3', 0.5, 0.5);
+	--scaleObject('bg3', 8, 8)
+
+--	makeAnimatedLuaSprite('objects', 'Stages/SonicP2/objects', -1000, -750)
+--	setLuaSpriteScrollFactor('objects', 0.9, 0.9);
+--	scaleObject('objects', 8, 8);
+--	
+--	makeLuaSprite('GHGround', 'Stages/SonicP2/GHGround', -1000, -750)
+--	setLuaSpriteScrollFactor('GHGround', 0.9, 0.9);
+--	scaleObject('GHGround', 8, 8)
+--
+--	makeAnimatedLuaSprite('flowers', 'Stages/SonicP2/flowers', -1000, -750)
+--	setLuaSpriteScrollFactor('flowers', 0.9, 0.9);
+--	scaleObject('flowers', 8, 8);
+--	
+--	addLuaSprite('YCR_sky', false)
+--	addLuaSprite('YCR_GrassBack', false)
+--	addLuaSprite('YCR_trees', false)
+--	addLuaSprite('YCR_Grass', false)
+----	addLuaSprite('YCR_TopOverlay', false)
+--	addLuaSprite('YCR_TreesFront', false)
+	--setProperty('bg1.antialiasing', false);
+	--setProperty('bg2.antialiasing', false);
+----	setProperty('bg3.antialiasing', false);
+	--setProperty('objects.antialiasing', false);
+	----setProperty('GHGround.antialiasing', false);
+--	setProperty('flowers.antialiasing', false);
+
+--end
+
+--function onStepHit() -- i hate this
+  
+  --  if curStep == 528 then
+   --    removeLuaSprite('YCR_sky',false)
+	--   removeLuaSprite('YCR_GrassBack',false)
+	--  -- removeLuaSprite('YCR_trees',false)
+--	   removeLuaSprite('YCR_Grass',false)
+--	   removeLuaSprite('YCR_TopOverlay',false)
+--	   removeLuaSprite('YCR_TreesFront',false)
+	 -- removeLuaSprite('YCR_trees',false)
+	  -- addLuaSprite('bg1',false)
+	  -- addLuaSprite('bg2',false)
+	 ----  addLuaSprite('bg3',false)
+	 --  addLuaSprite('objects',false)
+	--   addLuaSprite('GHGround',false)
+	----   addLuaSprite('flowers',false)
+	--end
+ --
+	----if curStep == 784 then
+	--   removeLuaSprite('bg1',false)
+	--   removeLuaSprite('bg2',false)
+	--   removeLuaSprite('bg3',false)
+	--   removeLuaSprite('objects',false)
+	  -- removeLuaSprite('GHGround',false)
+	--   removeLuaSprite('flowers',false)
+	 --  addLuaSprite('YCR_sky',false)
+	 -- -- addLuaSprite('YCR_GrassBack',false)
+	--   addLuaSprite('YCR_trees',false)
+	--   addLuaSprite('YCR_Grass',false)
+	 --  addLuaSprite('YCR_TopOverlay',false)
+	 --  addLuaSprite('YCR_TreesFront',false)
+	  -- addLuaSprite('YCR_trees',false)
+--	end
+
+--end
+
+
+-------------------------
+function onCreate()
+
+     makeLuaSprite('theSky','Stages/Endless/sonicFUNsky',-200,-200)
+	 addLuaSprite('theSky',false) 
+     setLuaSpriteScrollFactor('theSky', 0.2, 0.2);
+
+     makeLuaSprite('theMountains','Stages/Endless/Bush2',-200,0)
+	 addLuaSprite('theMountains',false) 
+     setLuaSpriteScrollFactor('theMountains', 0.3, 0.6);
+
+	 makeAnimatedLuaSprite('theBack','Stages/Endless/Majin Boppers Back',0,-400)
+	 addAnimationByPrefix('theBack','fire','MajinBop2 instance',24,true)
+	 addLuaSprite('theBack',false)
+	 objectPlayAnimation('theBack','MajinBop2 instance',true)
+
+     makeLuaSprite('theBush','Endless/Bush 1',-300,250)
+	 addLuaSprite('theBush',false) 
+     setLuaSpriteScrollFactor('theBush', 0.6, 0.6);
+
+	 makeAnimatedLuaSprite('theMajin','Stages/Endless/Majin Boppers Front',-400,-400)
+	 addAnimationByPrefix('theMajin','fire','MajinBop1 instance',24,true)
+	 addLuaSprite('theMajin',false)
+	 objectPlayAnimation('theMajin','MajinBop1 instance',true)
+
+	 makeLuaSprite('theGround','Stages/Endless/FUN floor BG',-200,450)
+	 addLuaSprite('theGround',false) 
+     setLuaSpriteScrollFactor('theGround', 1.0, 1.0);
+	 
+	 makeAnimatedLuaSprite('theRightMajin','Stages/Endless/majin FG2',-300,500)
+	 addAnimationByPrefix('theRightMajin','fire','majin front bopper',24,true)
+	 addLuaSprite('theRightMajin',true)
+	 objectPlayAnimation('theRightMajin','majin front bopper',true)
+
+	 makeAnimatedLuaSprite('theLeftMajin','Stages/Endless/majin FG1',1000,600)
+	 addAnimationByPrefix('theLeftMajin','fire','majin front bopper',24,true)
+	 addLuaSprite('theLeftMajin',true)
+	 objectPlayAnimation('theLeftMajin','majin front bopper',true)
+
+end
+
+function onBeatHit( ... )--for every beat
+    --body
+end
+
+function onStepHit( ... )-- for every step
+    -- body
+end
+
+function onUpdate( ... )
+	-- body
+end

@@ -1,0 +1,11 @@
+{
+	"idle_anim": "bf dance idle",
+	"image": "Menu_BF",
+	"position": [
+		-120,
+		-70
+	],
+	"flipX": false,
+	"scale": 0.75,
+	"confirm_anim": "M Dad Idle"
+}

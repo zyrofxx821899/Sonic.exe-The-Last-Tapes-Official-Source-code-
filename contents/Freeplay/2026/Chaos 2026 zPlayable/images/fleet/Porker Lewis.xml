@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Porker Lewis.png">
+<SubTexture name="Porker FG0000" x="0" y="0" width="344" height="1189" frameX="-21" frameY="-4" frameWidth="1089" frameHeight="1189" />
+<SubTexture name="Porker FG0001" x="344" y="0" width="370" height="1173" frameX="-15" frameY="-4" frameWidth="1089" frameHeight="1189" />
+<SubTexture name="Porker FG0002" x="714" y="0" width="370" height="1167" frameX="-6" frameY="-4" frameWidth="1089" frameHeight="1189" />
+<SubTexture name="Porker FG0003" x="1084" y="0" width="353" height="1166" frameX="-2" frameY="-4" frameWidth="1089" frameHeight="1189" />
+<SubTexture name="Porker FG0004" x="1437" y="0" width="355" height="1164" frameX="0" frameY="-4" frameWidth="1089" frameHeight="1189" />
+</TextureAtlas>

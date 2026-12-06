@@ -1,0 +1,9 @@
+{
+	"name": "Twisted zVersion",
+	"description": "By zJosiz",
+	"restart":false,
+	"runsGlobally": false,
+	"color": [0, 0, 0],
+	"discordRPC": "863222024192262205",
+	"iconFramerate": 10
+}

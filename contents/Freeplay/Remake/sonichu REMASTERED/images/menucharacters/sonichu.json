@@ -1,0 +1,11 @@
+{
+	"idle_anim": "sonichu idle",
+	"image": "Menu_Sonichu",
+	"position": [
+		-80,
+		90
+	],
+	"flipX": false,
+	"scale": 0.7,
+	"confirm_anim": "M Dad Idle"
+}

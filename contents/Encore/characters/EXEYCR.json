@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				271,
+				160
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "SonicEXE2 Idle0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				120,
+				150
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "SonicEXE2 Left0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				210,
+				159
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "SonicEXE2 Down0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				200,
+				161
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "SonicEXE2 Up0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				280,
+				170
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "SonicEXE2 Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SonicEXE2",
+	"position": [
+		-110,
+		-330
+	],
+	"healthicon": "ycr",
+	"flip_x": false,
+	"healthbar_colors": [
+		22,
+		13,
+		135
+	],
+	"camera_position": [
+		-370,
+		-30
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

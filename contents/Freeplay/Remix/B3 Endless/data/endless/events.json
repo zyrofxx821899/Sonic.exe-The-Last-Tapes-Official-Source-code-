@@ -1,0 +1,61 @@
+{
+	"song": {
+		"events": [
+			[
+				87096.7741935485,
+				[
+					[
+						"Play Animation",
+						"hey",
+						"gf"
+					]
+				]
+			],
+			[
+				87483.870967742,
+				[
+					[
+						"Play Luz",
+						"zoom",
+						""
+					],
+					[
+						"",
+						"",
+						""
+					]
+				]
+			],
+			[
+				87483.870967742,
+				[
+					[
+						"Majin Flash",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				112258.064516129,
+				[
+					[
+						"Majin Flash",
+						"1",
+						""
+					],
+					[
+						"Change Character",
+						"dad",
+						"majin-sonic-b3-a"
+					],
+					[
+						"Change Character",
+						"bf",
+						"bf-b3-a"
+					]
+				]
+			]
+		]
+	}
+}

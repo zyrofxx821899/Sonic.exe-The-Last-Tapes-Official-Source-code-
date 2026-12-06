@@ -1,0 +1,234 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				52,
+				119
+			],
+			"anim": "singLEFT-loop",
+			"fps": 24,
+			"name": "BF NOTE LEFT instance",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				52,
+				119
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "BF NOTE LEFT instance",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				36,
+				117
+			],
+			"anim": "idle-loop",
+			"fps": 24,
+			"name": "BF Super idle dance instance",
+			"indices": [
+				8,
+				9,
+				10,
+				11
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				36,
+				117
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "BF Super idle dance instance",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				40,
+				31
+			],
+			"anim": "singDOWN-loop",
+			"fps": 24,
+			"name": "BF NOTE DOWN instance",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				31
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "BF NOTE DOWN instance",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				21,
+				152
+			],
+			"anim": "singUP-loop",
+			"fps": 24,
+			"name": "BF NOTE UP instance",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				21,
+				152
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "BF NOTE UP instance",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-21,
+				119
+			],
+			"anim": "singRIGHT-loop",
+			"fps": 24,
+			"name": "BF NOTE RIGHT instance",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-21,
+				119
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "BF NOTE RIGHT instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				35,
+				110
+			],
+			"anim": "dodge",
+			"fps": 24,
+			"name": "dodge",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				3,
+				4,
+				5,
+				6,
+				3,
+				4,
+				5,
+				6,
+				3,
+				4,
+				5,
+				6,
+				3,
+				4,
+				5,
+				6,
+				3,
+				4,
+				5,
+				6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				35,
+				120
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "hey",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				4,
+				5,
+				6,
+				7,
+				4,
+				5,
+				6,
+				7,
+				4,
+				5,
+				6,
+				7
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Super_BoyFriend_Assets",
+	"position": [
+		26,
+		420
+	],
+	"healthicon": "super-bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		196,
+		0
+	],
+	"camera_position": [
+		240,
+		-170
+	],
+	"sing_duration": 4,
+	"scale": 1.9
+}

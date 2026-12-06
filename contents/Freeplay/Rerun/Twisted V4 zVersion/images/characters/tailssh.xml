@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tailssh.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="TailsIDK idle0000" x="324" y="350" width="356" height="362" frameX="-142" frameY="-141" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK idle0001" x="1566" y="0" width="364" height="344" frameX="-142" frameY="-159" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK idle0002" x="1566" y="344" width="357" height="321" frameX="-142" frameY="-182" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK idle0003" x="1144" y="0" width="422" height="329" frameX="-143" frameY="-174" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK idle0004" x="324" y="0" width="405" height="350" frameX="-143" frameY="-153" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK idle0005" x="1144" y="329" width="383" height="356" frameX="-142" frameY="-147" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK up0000" x="0" y="470" width="312" height="479" frameX="-151" frameY="-19" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK up0001" x="0" y="0" width="324" height="470" frameX="-142" frameY="-28" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK left0000" x="729" y="0" width="415" height="340" frameX="-58" frameY="-164" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK left0001" x="729" y="340" width="408" height="342" frameX="-64" frameY="-162" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK down0000" x="844" y="949" width="394" height="301" frameX="-85" frameY="-202" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK down0001" x="0" y="1267" width="396" height="284" frameX="-87" frameY="-217" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK right0000" x="421" y="949" width="423" height="313" frameX="-145" frameY="-190" frameWidth="640" frameHeight="559"/>
+	<SubTexture name="TailsIDK right0001" x="0" y="949" width="421" height="318" frameX="-145" frameY="-186" frameWidth="640" frameHeight="559"/>
+</TextureAtlas>
