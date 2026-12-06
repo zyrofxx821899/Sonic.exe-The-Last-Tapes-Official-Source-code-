@@ -66,10 +66,10 @@ jobs:
           allprojects { p ->
             rewrite(p.buildscript.repositories)
             rewrite(p.repositories)
-          }
-          gradle.taskGraph.whenReady { graph ->
-            graph.allTasks.each { t ->
-              if (t.name.toLowerCase().contains("stripdebugdebugsymbols")) { t.enabled = false }
+            p.afterEvaluate { q ->
+              if (q.plugins.hasPlugin('com.android.application')) {
+                q.android.packagingOptions.doNotStrip('**/*.so')
+              }
             }
           }
           EOF
@@ -95,6 +95,12 @@ jobs:
       - name: Compile
         run: |
           haxelib run lime build android
+
+      - name: Check Native Libraries
+        run: |
+          APK=$(ls export/release/android/bin/app/build/outputs/apk/debug/*.apk | head -n 1)
+          echo "$APK"
+          unzip -l "$APK" | grep "\.so" || echo "NO NATIVE LIBRARIES FOUND"
 
       - name: Build Mobile Assets
         run: |
