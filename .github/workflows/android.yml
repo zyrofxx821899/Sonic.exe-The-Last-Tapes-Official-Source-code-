@@ -96,9 +96,27 @@ jobs:
         run: |
           haxelib run lime build android
 
+      - name: Build Mobile Assets
+        run: |
+          mkdir -p mobile_assets/mods/Freeplay mobile_assets/mods/Encore
+          [ -d contents/Freeplay ] && cp -r contents/Freeplay/. mobile_assets/mods/Freeplay/ || true
+          [ -d contents/Encore ] && cp -r contents/Encore/. mobile_assets/mods/Encore/ || true
+          [ -d source/freeplay/Freeplay ] && cp -r source/freeplay/Freeplay/. mobile_assets/mods/Freeplay/ || true
+          [ -d source/encore/Encore ] && cp -r source/encore/Encore/. mobile_assets/mods/Encore/ || true
+          [ -d contents/contents/Freeplay ] && cp -r contents/contents/Freeplay/. mobile_assets/mods/Freeplay/ || true
+          [ -d contents/contents/Encore ] && cp -r contents/contents/Encore/. mobile_assets/mods/Encore/ || true
+          du -sh mobile_assets
+
       - name: Upload Artifact
         uses: actions/upload-artifact@main
         with:
           name: Madness Incident 0201A Mobile
           path: export/release/android/bin/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+
+      - name: Upload Mobile Assets
+        uses: actions/upload-artifact@main
+        with:
+          name: mobile assets
+          path: mobile_assets
           if-no-files-found: error
