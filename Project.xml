@@ -125,6 +125,10 @@
 	<haxelib name="extension-androidtools" if="android" />
     <config:android permission="android.permission.READ_EXTERNAL_STORAGE" if="android" />
 	<config:android permission="android.permission.WRITE_EXTERNAL_STORAGE" if="android" />
+	<config:android permission="android.permission.INTERNET" if="android" />
+	<config:android permission="android.permission.WAKE_LOCK" if="android" />
+	<config:android permission="android.permission.VIBRATE" if="android" />
+	<config:android permission="android.permission.ACCESS_NETWORK_STATE" if="android" />
 	
 	<!-- Disable Discord IO Thread -->
 	<haxedef name="DISCORD_DISABLE_IO_THREAD" if="hxdiscord_rpc" />
