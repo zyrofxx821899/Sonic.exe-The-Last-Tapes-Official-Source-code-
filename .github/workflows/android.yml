@@ -10,6 +10,18 @@ jobs:
       - name: Checkout
         uses: actions/checkout@main
 
+      - name: Restore Base Psych Files
+        run: |
+          git clone --depth 1 --branch 1.0.4 https://github.com/ShadowMario/FNF-PsychEngine.git psych_base
+          cd psych_base
+          find assets/shared \( -name "*.xml" -o -name "*.json" -o -name "*.txt" \) | while read f; do
+            mkdir -p "../$(dirname "$f")"
+            cp -n "$f" "../$f"
+          done
+          cd ..
+          rm -rf psych_base
+          find assets/shared -name "*.xml" | wc -l
+
       - name: Setup Java JDK
         uses: actions/setup-java@main
         with:
@@ -96,6 +108,7 @@ jobs:
           APK=$(ls export/release/android/bin/app/build/outputs/apk/debug/*.apk | head -n 1)
           echo "$APK"
           unzip -l "$APK" | grep "\.so" || echo "NO NATIVE LIBRARIES FOUND"
+          unzip -l "$APK" | grep -c "assets/shared/images/menu" || echo "NO MENU IMAGES FOUND"
 
       - name: Build Mobile Assets
         run: |
