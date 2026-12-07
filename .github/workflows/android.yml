@@ -66,11 +66,6 @@ jobs:
           allprojects { p ->
             rewrite(p.buildscript.repositories)
             rewrite(p.repositories)
-            p.afterEvaluate { q ->
-              if (q.plugins.hasPlugin('com.android.application')) {
-                q.android.packagingOptions.doNotStrip('**/*.so')
-              }
-            }
           }
           EOF
 
@@ -78,12 +73,12 @@ jobs:
           if [ -n "$SDKMANAGER_BIN" ]; then
             export JAVA_HOME_SDK="${JAVA_HOME_17_X64:-$JAVA_HOME}"
             yes | JAVA_HOME="$JAVA_HOME_SDK" "$SDKMANAGER_BIN" --licenses >/dev/null || true
-            JAVA_HOME="$JAVA_HOME_SDK" "$SDKMANAGER_BIN" --install "ndk;25.2.9519653" || true
+            JAVA_HOME="$JAVA_HOME_SDK" "$SDKMANAGER_BIN" --install "ndk;21.4.7075529"
           fi
-          if [ -d "/usr/local/lib/android/sdk/ndk/25.2.9519653" ]; then
-            NDK_DIR="/usr/local/lib/android/sdk/ndk/25.2.9519653"
-          else
-            NDK_DIR="$ANDROID_NDK_LATEST_HOME"
+          NDK_DIR="$ANDROID_HOME/ndk/21.4.7075529"
+          if [ ! -d "$NDK_DIR" ]; then
+            echo "NDK 21.4.7075529 NOT FOUND"
+            exit 1
           fi
           echo "ANDROID_NDK_ROOT=$NDK_DIR" >> "$GITHUB_ENV"
           echo "ANDROID_NDK_HOME=$NDK_DIR" >> "$GITHUB_ENV"
