@@ -70,6 +70,8 @@
 
 	<!-- Assets -->
 	<assets path="assets/fonts" />
+	<assets path="assets/images" rename="assets/shared/images" />
+	<assets path="assets/sounds" rename="assets/shared/sounds" include="welcomeMoment.ogg" />
 	<assets path="assets/shared"        exclude="*.ogg" if="web"/>
 	<assets path="assets/shared"        exclude="*.mp3" unless="web"/>
 	<assets path="assets/embed"         exclude="*.ogg" if="web" embed="true"/>
