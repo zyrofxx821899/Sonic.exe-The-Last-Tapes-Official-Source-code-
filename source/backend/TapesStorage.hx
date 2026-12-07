@@ -31,6 +31,18 @@ class TapesStorage
 		#end
 	}
 
+	public static function ensure():Void
+	{
+		#if android
+		try
+		{
+			if (!FileSystem.exists(baseDir())) FileSystem.createDirectory(baseDir());
+			if (!FileSystem.exists(baseDir() + 'mods')) FileSystem.createDirectory(baseDir() + 'mods');
+		}
+		catch (e:Dynamic) {}
+		#end
+	}
+
 	public static function canRead():Bool
 	{
 		#if android
@@ -61,6 +73,7 @@ class TapesStorage
 	public static function apply():Void
 	{
 		#if android
+		if (hasPermission()) ensure();
 		if (canRead())
 		{
 			try
