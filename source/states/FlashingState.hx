@@ -12,18 +12,22 @@ class FlashingState extends MusicBeatState
 	var warnText:FlxText;
 	override function create()
 	{
+		#if mobile
+		addVirtualPad(NONE, A_B);
+		#end
+
 		super.create();
 
 		var bg:FlxSprite = new FlxSprite().makeGraphic(FlxG.width, FlxG.height, FlxColor.BLACK);
 		add(bg);
 
-		warnText = new FlxText(0, 0, FlxG.width,
-			"Hey, watch out!\n
-			This Mod contains some flashing lights!\n
-			Press ENTER to disable them now or go to Options Menu.\n
-			Press ESCAPE to ignore this message.\n
-			You've been warned!",
-			32);
+		#if mobile
+		var msg:String = "Hey, watch out!\n\nThis Mod contains some flashing lights!\n\nPress A to disable them now or go to Options Menu.\n\nPress B to ignore this message.\n\nYou've been warned!";
+		#else
+		var msg:String = "Hey, watch out!\n\nThis Mod contains some flashing lights!\n\nPress ENTER to disable them now or go to Options Menu.\n\nPress ESCAPE to ignore this message.\n\nYou've been warned!";
+		#end
+
+		warnText = new FlxText(0, 0, FlxG.width, msg, 32);
 		warnText.setFormat(Paths.font("vcr.ttf"), 32, FlxColor.WHITE, CENTER);
 		warnText.screenCenter(Y);
 		add(warnText);
